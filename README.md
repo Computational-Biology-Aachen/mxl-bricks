@@ -18,7 +18,7 @@
 
 ## Installation
 
-You can install mxlpy using pip: `pip install mxlmodels`.
+You can install MxlBricks using pip: `pip install mxlbricks`.
 
 Done. Simple as that.
 

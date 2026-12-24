@@ -31,13 +31,13 @@ classifiers = [
   "Operating System :: POSIX",
   "Operating System :: Unix",
   "Programming Language :: Python :: 3",
-  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.13",
   "Topic :: Scientific/Engineering",
   "Topic :: Software Development",
 ]
 dependencies = ["mxlpy>=0.38.0"]
-description = "MxlBricks is a Python package to quickly build large mechanistic models"
-keywords = ["metabolic", "modelling", "ode"]
+description = "Reusable reaction building blocks to compose large kinetic ODE models with MxlPy"
+keywords = ["ode", "kinetic-modeling", "systems-biology", "metabolic-modeling", "model-composition", "mxlpy"]
 license = "MIT"
 maintainers = [
   { email = "marvin.vanaalst@gmail.com", name = "Marvin van Aalst" },
@@ -46,6 +46,11 @@ name = "mxlbricks"
 readme = "README.md"
 requires-python = ">=3.13"
 version = "1.0.0"
+
+[project.urls]
+Documentation = "https://computational-biology-aachen.github.io/mxl-bricks/"
+Repository = "https://github.com/Computational-Biology-Aachen/mxl-bricks"
+Issues = "https://github.com/Computational-Biology-Aachen/mxl-bricks/issues"
 
 [tool.hatchling]
 from = "src"
